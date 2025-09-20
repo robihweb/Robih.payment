@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Robihh Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: url('https://raw.githubusercontent.com/NdikzDatabase/Database/main/Database/1758297477296-7amihq.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            z-index: 1;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-top: 20px;
+        }
+        
+        .watermark {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+        
+        .opening-text {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+        
+        .payment-options {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .payment-button {
+            position: relative;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            width: 200px;
+            text-align: center;
+        }
+        
+        .payment-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: all 0.5s ease;
+        }
+        
+        .payment-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .payment-button:hover::before {
+            left: 100%;
+        }
+        
+        .payment-button:active {
+            transform: translateY(0);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .payment-button.qris {
+            background: linear-gradient(45deg, #4facfe, #00f2fe);
+        }
+        
+        .payment-button.dana {
+            background: linear-gradient(45deg, #00cc99, #00cc66);
+        }
+        
+        .closing-text {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.1rem;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: auto;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 600px) {
+            .payment-options {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .payment-button {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="watermark">ROBIHH STORE</div>
+    
+    <div class="container">
+        <header>
+            <h1>ROBIHH STORE PAYMENT</h1>
+        </header>
+        
+        <div class="opening-text">
+            <p>Assalamualaikum Warahmatullahi Wabarakatuh, Selamat Datang di Web Payment Robihh Store. Jika Mau Transfer Silahkan Pilih Metode Pembayaran dan Jangan Lupa SS Hasil Transfer Nya Agar Kami Bisa Memproses Barang Anda.</p>
+        </div>
+        
+        <div class="payment-options">
+            <button class="payment-button qris" onclick="window.open('https://files.catbox.moe/kq4tkm.jpeg', '_blank')">QRIS</button>
+            <button class="payment-button dana" onclick="alert('Nomor DANA: 085326650918\nAtas Nama: R/R')">DANA</button>
+        </div>
+        
+        <div class="closing-text">
+            <p>Terima Kasih Telah Mempercayai Robihh Store 🔥</p>
+        </div>
+    </div>
+    
+    <footer>
+        &copy; 2023 Robihh Store. All rights reserved.
+    </footer>
+</body>
+</html>
